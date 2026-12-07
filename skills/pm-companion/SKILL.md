@@ -5,7 +5,7 @@ description: Open product management frameworks as interactive boards the PM fil
 
 # Product frameworks as boards
 
-The Response Shift PM Frameworks server has three tools: `list_frameworks`, `open_framework` and `get_framework_guidance`. It runs no model and keeps no board. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework and you review the work.
+The Product Manager Wingman server has three tools: `list_frameworks`, `open_framework` and `get_framework_guidance`. It runs no model and keeps no board. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework and you review the work.
 
 ## 1. Choose the framework
 

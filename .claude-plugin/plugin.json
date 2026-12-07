@@ -1,8 +1,10 @@
 {
   "name": "pm-companion",
+  "displayName": "Product Manager Wingman",
   "version": "1.0.0",
   "description": "Twelve product management frameworks as boards in your chat: RICE, Impact vs Effort, Opportunity Solution Tree, roadmap and more. Free with any Response Shift account. Your agent picks the framework and reviews your board with you.",
   "author": { "name": "Response Shift", "url": "https://responseshift.com" },
   "homepage": "https://product.responseshift.com/plugin",
+  "repository": "https://github.com/RSDev1-1/response-shift-pm-frameworks",
   "keywords": ["product-management", "frameworks", "prioritization", "roadmap"]
 }

@@ -1,4 +1,4 @@
-# Response Shift PM Frameworks
+# Product Manager Wingman
 
 Twelve product management frameworks as boards in your chat, by Response Shift.
 
