@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "pm-companion": { "type": "http", "url": "https://product.responseshift.com/plugin/mcp" }
+    "pm-wingman": { "type": "http", "url": "https://product.responseshift.com/plugin/mcp" }
   }
 }

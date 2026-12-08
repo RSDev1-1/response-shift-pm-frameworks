@@ -40,7 +40,7 @@ See [product.responseshift.com/plugin](https://product.responseshift.com/plugin)
 every app. In Claude Code you can also add the server directly:
 
 ```sh
-claude mcp add --transport http pm-companion-frameworks https://product.responseshift.com/plugin/mcp
+claude mcp add --transport http pm-wingman https://product.responseshift.com/plugin/mcp
 ```
 
 Then run `/mcp` in Claude Code, choose the server and sign in.
@@ -52,7 +52,7 @@ you in text.
 
 - `.claude-plugin/plugin.json`: the plugin manifest.
 - `.mcp.json`: the server address, `https://product.responseshift.com/plugin/mcp`.
-- `skills/pm-companion/SKILL.md`: how your agent chooses and opens boards, and when it
+- `skills/pm-wingman/SKILL.md`: how your agent chooses and opens boards, and when it
   asks for a Response Shift review.
 
 ## Support

@@ -1,5 +1,5 @@
 ---
-name: pm-companion
+name: pm-wingman
 description: Open product management frameworks as interactive boards that check the entries while the PM works and mark the entries you drafted. Seventeen frameworks - Opportunity Solution Tree, Impact vs Effort, Jobs To Be Done, feature comparison, positioning, RICE, ICE, MoSCoW, RACI, roadmap, KPI tree, affinity diagram, SWOT, Business Model Canvas, Ansoff Matrix, Value Proposition Canvas and Lean Canvas. Use when a PM needs to prioritize, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options, test an offer against a segment or put a new idea on one page, or asks for one of these frameworks as a board or table, filled in by them or drafted from their notes.
 ---
 
