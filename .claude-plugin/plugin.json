@@ -5,7 +5,10 @@
   "description": "Seventeen product management frameworks as boards in your chat: RICE, SWOT, Business Model Canvas, Opportunity Solution Tree, roadmap and more. The board checks your entries as you work and marks what your agent filled in; your agent picks the framework and works from your board with you, and nothing on a board reaches a Response Shift model. Only when you ask for a Response Shift review is that board, with a short summary of your chat, sent to our reviewer. Free with any Response Shift account.",
   "author": { "name": "Response Shift", "url": "https://responseshift.com" },
   "homepage": "https://product.responseshift.com/plugin",
+  "documentationUrl": "https://product.responseshift.com/plugin",
+  "supportUrl": "https://product.responseshift.com/plugin#support",
   "repository": "https://github.com/RSDev1-1/response-shift-pm-frameworks",
+  "termsOfServiceUrl": "https://responseshift.academy/terms/",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": ["product-management", "frameworks", "prioritization", "roadmap"]
 }
