@@ -5,7 +5,7 @@ description: Open product management frameworks as interactive boards that check
 
 # Product frameworks as boards
 
-The Product Manager Wingman server has two tools, `list_frameworks` and `open_framework`, and on some accounts a third, `review_board`. Response Shift runs no model for the first two and keeps no board. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and you review the board the PM submits.
+The Product Manager Wingman server has two tools, `list_frameworks` and `open_framework`, and on some accounts a third, `review_board`. Response Shift runs no model for the first two and keeps no board. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and the board the PM submits is their input for what you are working on together.
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a first place that hangs on one estimate, a scope where most items are a Must, or a link that points back in time. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
@@ -26,13 +26,14 @@ The board does two things a table in the chat does not. It shows the PM checks w
 
 ## 3. Wait for Submit
 
-- When the board shows, stop and let the PM work. Do not review, summarize or score it until they press Submit.
-- The submission arrives as the PM's message asking you to review the board. It carries the board as text, the board data, the facts and checks the board computed, and which entries are still yours.
+- When the board shows, stop and let the PM work. Do not summarize, score or comment on it until they press Submit.
+- The submission arrives as the PM's message handing you the board as input for what you are working on together. It carries the board as text, the board data, the facts and checks the board computed, and which entries are still yours.
 - If the PM asks something while they work, answer it. Do not change the board for them unless they ask.
 
 ## 4. After Submit
 
-- Review the board in your own way, from the board text, the facts and checks the board computed, and the conversation.
+- Carry on with what the PM is working on, using the board text, the facts and checks the board computed, and the conversation.
+- Do not review the board or grade it unless the PM asks. When they ask, review it in your own way.
 - The facts and checks are worked out by code from the entries. You do not need to recompute them.
 - Entries that are still yours are your own estimates: the PM has not changed or confirmed them yet.
 - Offer to reopen the board with the changes the PM wants.

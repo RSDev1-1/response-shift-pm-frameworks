@@ -10,12 +10,12 @@ filled in is marked as its own until you change or confirm it. You drag, score a
 edit, and the board shows what your entries add up to as you work: a first place
 that hangs on one estimate, a scope where most things are a Must, a feature planned
 before what it depends on. Nothing goes to your agent until you press Submit; your
-agent then reviews the board and can reopen it with changes.
+agent then works from the board as your input and can reopen it with changes.
 
-## Your agent reviews; ours only when you ask
+## A review only when you ask
 
-Your own agent reviews your boards, and nothing on a board reaches a Response Shift
-model. Only when you ask for a Response Shift review, on the board or through your
+Your boards go to your own agent, and nothing on a board reaches a Response Shift
+model. Your agent reviews a board when you ask it to. Only when you ask for a Response Shift review, on the board or through your
 agent, is that board, with a short summary of your chat, sent to our reviewer. A
 review costs Product Mastery credits, and a connection can ask for one only if you
 allowed it when you connected it or later on the Connections page.
