@@ -1,11 +1,11 @@
 ---
 name: pm-wingman
-description: Open product management frameworks as interactive boards that check the entries while the PM works and mark the entries you drafted. Seventeen frameworks - Opportunity Solution Tree, Impact vs Effort, Jobs To Be Done, feature comparison, positioning, RICE, ICE, MoSCoW, RACI, roadmap, KPI tree, affinity diagram, SWOT, Business Model Canvas, Ansoff Matrix, Value Proposition Canvas and Lean Canvas. Use when a PM needs to prioritize, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options, test an offer against a segment or put a new idea on one page, or asks for one of these frameworks as a board or table, filled in by them or drafted from their notes.
+description: Open product management frameworks as interactive boards that check the entries while the PM works and mark the entries you drafted. Seventeen frameworks - Opportunity Solution Tree, Impact vs Effort, Jobs To Be Done, feature comparison, positioning, RICE, ICE, MoSCoW, RACI, roadmap, KPI tree, affinity diagram, SWOT, Business Model Canvas, Ansoff Matrix, Value Proposition Canvas and Lean Canvas. Use when a PM needs to prioritize or choose between features, ideas or options, put their own numbers or scores on them before deciding, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options, test an offer against a segment or put a new idea on one page, also when that choice feeds a note, a recommendation or a plan they are writing, or asks for one of these frameworks as a board or table, filled in by them or drafted from their notes.
 ---
 
 # Product frameworks as boards
 
-The Product Manager Wingman server has two tools, `list_frameworks` and `open_framework`, and on some accounts a third, `review_board`. Response Shift runs no model for the first two and keeps no board. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and the board the PM submits is their input for what you are working on together.
+The Product Manager Wingman server lists its frameworks with `list_frameworks` and opens them as boards with `open_framework`. Four more tools open the same boards, each for the frameworks of one kind of work: `prioritization_scoring_board`, `strategy_positioning_board`, `customer_discovery_board` and `roadmap_roles_metrics_board`. On some accounts there is also `review_board`. Response Shift runs a model only for `review_board` and keeps no board. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and the board the PM submits is their input for what you are working on together.
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a first place that hangs on one estimate, a scope where most items are a Must, or a link that points back in time. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
@@ -14,12 +14,14 @@ The board does two things a table in the chat does not. It shows the PM checks w
 - Read `list_frameworks`, or the one-line purposes in the `open_framework` description. Pick the framework that fits the PM's question.
 - When the question spans more than one, open more than one. For example, score the options with RICE, then sequence the winners with the roadmap builder.
 - Tell the PM in one line why the framework fits. Do not hand them the whole list to choose from unless they ask for it.
+- When the choice feeds something else the PM is writing, such as a note to leadership, a recommendation or a plan, open the board first and write that from the submitted board.
 - If no framework fits, say so and help without a board.
 
 ## 2. Open the board
 
-- Call `open_framework` with `framework_id`. Add `product_name` or `product_context` only when the PM gave them.
+- Call `open_framework`, or the tool named for that kind of work, with `framework_id`. Add `product_name` or `product_context` only when the PM gave them.
 - Prefill with what the PM has said or given you in this conversation: their options, estimates, users, stakeholders, notes or documents. An empty board is a good start.
+- On the scoring boards (RICE, ICE) the PM types their own numbers for each option and the board works out each score and the ranking as they type. A PM who wants their own numbers on the options gets one of them, with the options filled in and the scores left empty.
 - When the PM asks you to draft the board, you may add entries or estimates of your own. List the text of every one of them in `assumed`, including entries whose numbers are your estimate. The board marks them as yours. Never pass your own estimate off as the PM's, and do not add entries only to make the board look complete.
 - Tell the PM in one line which entries you filled in.
 - To reopen a submitted board with changes, pass `board` set to the submitted board data, edited. Do not send `prefill` as well. List in `assumed` the entries the submission says are still yours, and any you add.
