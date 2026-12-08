@@ -6,5 +6,6 @@
   "author": { "name": "Response Shift", "url": "https://responseshift.com" },
   "homepage": "https://product.responseshift.com/plugin",
   "repository": "https://github.com/RSDev1-1/response-shift-pm-frameworks",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": ["product-management", "frameworks", "prioritization", "roadmap"]
 }
