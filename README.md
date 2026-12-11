@@ -22,7 +22,7 @@ allowed it when you connected it or later on the Connections page.
 
 Frameworks: Opportunity Solution Tree, Impact vs Effort, Jobs To Be Done, Feature
 comparison, Positioning, RICE, ICE, MoSCoW, RACI, Roadmap builder, KPI tree, Affinity
-diagram, SWOT, Business Model Canvas, Ansoff Matrix, Value Proposition Canvas and
+diagram, SWOT, Business model map, Ansoff Matrix, Value proposition fit and
 Lean Canvas.
 
 ## Free with any Response Shift account
