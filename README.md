@@ -34,26 +34,12 @@ account id with your connections and this hour's and today's call counts, a cred
 record for each review you ask for, and an anonymous daily count of use per tool,
 framework and kind of app. Read the [privacy statement](https://product.responseshift.com/plugin/privacy).
 
-## Install
+## In other apps
 
-See [product.responseshift.com/plugin](https://product.responseshift.com/plugin) for
-every app. In Claude Code you can also add the server directly:
-
-```sh
-claude mcp add --transport http pm-wingman https://product.responseshift.com/plugin/mcp
-```
-
-Then run `/mcp` in Claude Code, choose the server and sign in.
-
-A terminal shows no board, so there your agent works through the framework with
-you in text.
-
-## What is in this folder
-
-- `.claude-plugin/plugin.json`: the plugin manifest.
-- `.mcp.json`: the server address, `https://product.responseshift.com/plugin/mcp`.
-- `skills/pm-wingman/SKILL.md`: how your agent chooses and opens boards, and when it
-  asks for a Response Shift review.
+How to add it to each app is on
+[product.responseshift.com/plugin](https://product.responseshift.com/plugin).
+Where an app cannot show a board, your agent works through the framework with you
+in text.
 
 ## Support
 
