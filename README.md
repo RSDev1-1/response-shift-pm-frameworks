@@ -1,4 +1,4 @@
-# Product Manager Wingman
+# Product Wingman
 
 Seventeen product management frameworks as boards in your chat, by Response Shift.
 The boards, the checks they run and the optional Response Shift review are built on
