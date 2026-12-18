@@ -14,23 +14,37 @@ agent then works from the board as your input and can reopen it with changes.
 
 ## A review only when you ask
 
-Your boards go to your own agent, and nothing on a board reaches a Response Shift
-model. Your agent reviews a board when you ask it to. Only when you ask for a Response Shift review, on the board or through your
+Your boards go to your own agent. Your agent reviews a board when you ask it to. Only when you ask for a Response Shift review, on the board or through your
 agent, is that board sent to our reviewer. A
 review costs Product Mastery credits, and a connection can ask for one only if you
-allowed it when you connected it or later on the Connections page.
+allowed it when you connected it or later in Settings.
 
 Frameworks: Opportunity Solution Tree, Impact vs Effort, Jobs To Be Done, Feature
 comparison, Positioning, RICE, ICE, MoSCoW, RACI, Roadmap builder, KPI tree, Affinity
 diagram, SWOT, Business model map, Ansoff Matrix, Value proposition fit and
 Lean Canvas.
 
-## Free with any Response Shift account
+## Your work, kept between chats
+
+If configured in your account, Product Wingman also keeps:
+
+- **Projects:** one product from discovery to launch, step by step. A board you submit
+  for a step is saved in that step.
+- **Second brain:** your decisions, customer feedback, client processes and what your
+  stakeholders think, as short notes. Your agent looks them up at the start of product
+  work and saves what you tell it.
+
+Keeping work is off for each app until you allow it. Your agent says where each note
+went, and you can undo it. You see, export and delete everything on your own pages, and
+it stays until you delete it. The privacy statement says which notes our AI reads to
+tidy them, and how to turn that off.
+
+## Boards are free with any Response Shift account
 
 The first time you use it, Claude asks you to sign in with a Response Shift account.
 Creating one is free. Each account has 60 tool calls an hour and 300 a day, shared by
-all the apps you connect. Response Shift stores no board content. It keeps your
-account id with your connections and this hour's and today's call counts, a credit
+all the apps you connect. Response Shift stores a board
+only when you save it to a project step. It keeps your account id with your connections and this hour's and today's call counts, a credit
 record for each review you ask for, and an anonymous daily count of use per tool,
 framework and kind of app. Read the [privacy statement](https://product.responseshift.com/plugin/privacy).
 
