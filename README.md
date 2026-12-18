@@ -19,6 +19,13 @@ agent, is that board sent to our reviewer. A
 review costs Product Mastery credits, and a connection can ask for one only if you
 allowed it when you connected it or later in Settings.
 
+Our reviewer is an AI model, not a person, and not your own agent. The Response Shift
+review is written by an AI model run by Anthropic. Our server sends Anthropic
+the board you asked us to review and nothing else from your chat. Before that, TypeSafe
+checks that the request is safe to send to an AI model. The
+[privacy statement](https://product.responseshift.com/plugin/privacy) lists every
+company that handles a review.
+
 Frameworks: Opportunity Solution Tree, Impact vs Effort, Jobs To Be Done, Feature
 comparison, Positioning, RICE, ICE, MoSCoW, RACI, Roadmap builder, KPI tree, Affinity
 diagram, SWOT, Business model map, Ansoff Matrix, Value proposition fit and
@@ -36,8 +43,13 @@ If configured in your account, Product Wingman also keeps:
 
 Keeping work is off for each app until you allow it. Your agent says where each note
 went, and you can undo it. You see, export and delete everything on your own pages, and
-it stays until you delete it. The privacy statement says which notes our AI reads to
-tidy them, and how to turn that off.
+it stays until you delete it.
+
+Where the AI tidy-up is on for your account, it is also done by an AI model run
+by Anthropic. It reads notes in Second brain and answers only whether one note already
+says everything in another, or whether two decisions disagree. Nothing the model writes
+is stored or shown. The privacy statement says which notes it reads, and how to turn it
+off.
 
 ## Boards are free with any Response Shift account
 
