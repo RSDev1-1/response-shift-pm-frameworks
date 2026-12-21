@@ -1,7 +1,7 @@
 {
   "name": "pm-wingman",
   "displayName": "Product Manager Wingman",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Seventeen product management frameworks as boards in your chat: RICE, SWOT, Opportunity Solution Tree, Lean Canvas, roadmap and more. The board checks your entries as you work and marks what your agent filled in. If configured in your account, it also keeps product projects and a second brain of your decisions, customer feedback and stakeholder views, so your agent can look them up in a later chat. Keeping work is off for each app until you allow it. A board is sent to a Response Shift reviewer only when you ask for a review. Boards are free with any Response Shift account.",
   "author": { "name": "Response Shift", "url": "https://responseshift.com" },
   "homepage": "https://product.responseshift.com/plugin",

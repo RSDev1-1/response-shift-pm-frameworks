@@ -9,6 +9,15 @@ The Product Wingman server lists its frameworks with `list_frameworks` and opens
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a first place that hangs on one estimate, a scope where most items are a Must, or a link that points back in time. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
+## Not connected yet? Help first, then say so once
+
+Look for the Product Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat. Then:
+
+- Answer their question in text, working through the framework that fits (step 6). Never hold back help because the server is not connected.
+- After your answer, say once, in one line, that this opens as a board they can edit and score once Product Wingman is connected and turned on in this app, and that connecting takes one sign-in with a Response Shift account.
+- Say it once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
+- If they ask how to connect it, tell them where this app lists its connectors if you know, and say so if you do not.
+
 ## 1. Choose the framework
 
 - Read `list_frameworks`, or the one-line purposes in the `open_framework` description. Pick the framework that fits the PM's question.
