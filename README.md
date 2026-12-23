@@ -37,7 +37,10 @@ A RACI board opens with the four teams. It shows when nobody is accountable.
 A Jobs To Be Done board opens with what you know. What your agent added stays marked
 until you confirm it.
 
-If no board opens yet, connect the plugin once: on its page in your app, under Connectors.
+## Set it up once
+
+Add the plugin, press **Finish setup** on its page and sign in once. Then ask in any chat.
+If the setup is done and no board opens, press **Connect** on the same page, under Connectors.
 
 ## A review only when you ask
 
