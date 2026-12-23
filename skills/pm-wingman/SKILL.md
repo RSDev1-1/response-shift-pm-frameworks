@@ -1,6 +1,6 @@
 ---
 name: pm-wingman
-description: Product context and framework boards for product managers. Use at the start of any product work, before answering on pricing, customers, client calls, features, launches, stakeholder updates, sign-up or onboarding problems. Where the server lists recall_product_context, first look up what the PM already decided or heard, then save the decisions, customer feedback, client processes and stakeholder views they state. Use it too when a PM needs to prioritize or choose between features, ideas or options, put their own numbers on them, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options or test an offer, even when they name no framework, such as who should own what on a launch or which ideas are cheap wins. Opens RICE, ICE, MoSCoW, Impact vs Effort, Jobs To Be Done, Opportunity Solution Tree, RACI, roadmap, KPI tree, SWOT, positioning, Lean Canvas and more as boards.
+description: Product context and framework boards for product managers. Use at the start of any product work, before answering on pricing, customers, client calls, features, launches, stakeholder updates, sign-up or onboarding problems. Where the server lists recall_product_context, first look up what the PM already decided or heard, then save the decisions, customer feedback, client processes and stakeholder views they state. Use it too when a PM needs to prioritize or choose between features, ideas or options, put their own numbers on them, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options or test an offer, even when they name no framework, such as who should own what on a launch or which ideas are cheap wins. A PM with one engineer and three requests sees which comes first on their own numbers. Opens RICE, RACI, KPI tree, SWOT and more as boards.
 ---
 
 # Product frameworks as boards
@@ -9,14 +9,14 @@ The Product Wingman server lists its frameworks with `list_frameworks` and opens
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a first place that hangs on one estimate, a scope where most items are a Must, or a link that points back in time. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
-## Not connected yet? Help first, then say so once
+## Not connected yet? Ask about connecting first
 
-Look for the Product Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat. Then:
+Look for the Product Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat.
 
-- Answer their question in text, working through the framework that fits (step 6). Never hold back help because the server is not connected.
-- After your answer, say once, in one line, that this opens as a board they can edit and score once Product Wingman is connected and turned on in this app, and that connecting takes one sign-in with a Response Shift account.
-- Say it once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
-- If they ask how to connect it, tell them where this app lists its connectors if you know, and say so if you do not.
+- The board for their request opens only through the connection. Once Product Wingman is connected, you open it with what the PM already told you.
+- So start with the connection, before other work on the request. In two or three lines, say what the board would show them for this question, such as which option comes first on their own numbers and whether that hangs on one estimate, and where to connect: on this plugin's page, under Connectors (one sign-in with a Response Shift account). Ask whether they want to connect now or go on without the board, and wait for the answer.
+- If they go on without it, help fully in text, working through the framework that fits (step 6). Leave saved notes out.
+- Ask once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
 
 ## 1. Choose the framework
 

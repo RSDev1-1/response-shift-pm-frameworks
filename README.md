@@ -12,6 +12,33 @@ that hangs on one estimate, a scope where most things are a Must, a feature plan
 before what it depends on. Nothing goes to your agent until you press Submit; your
 agent then works from the board as your input and can reopen it with changes.
 
+## What to ask, and what you get
+
+**Decide what to build first.** Ask:
+
+> I have one engineer next quarter and three requests: bulk export, single sign-on and a
+> mobile app. Which comes first?
+
+A RICE board opens with the three filled in. You add your numbers. It ranks them and
+shows when first place hangs on one estimate.
+
+**Agree who owns what.** Ask:
+
+> Product, marketing, sales and support are all on our pricing launch. Who should own
+> what?
+
+A RACI board opens with the four teams. It shows when nobody is accountable.
+
+**See what customers are trying to get done.** Ask:
+
+> Freelancers tell us they want to get paid faster. What are they really hiring our
+> invoicing tool for?
+
+A Jobs To Be Done board opens with what you know. What your agent added stays marked
+until you confirm it.
+
+If no board opens yet, connect the plugin once: on its page in your app, under Connectors.
+
 ## A review only when you ask
 
 Your boards go to your own agent. Your agent reviews a board when you ask it to. Only when you ask for a Response Shift review, on the board or through your
