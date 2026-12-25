@@ -5,7 +5,8 @@ The boards, the checks they run and the optional Response Shift review are built
 Response Shift's product management knowledge.
 
 Ask your agent about a product decision. It picks the framework that fits, or more
-than one, and opens it as a board with what you already said. Anything your agent
+than one, and opens it as a board with what you already said: the same board
+each time, with your own points side by side. Anything your agent
 filled in is marked as its own until you change or confirm it. You drag, score and
 edit, and the board shows what your entries add up to as you work: a first place
 that hangs on one estimate, a scope where most things are a Must, a feature planned
@@ -63,7 +64,7 @@ Lean Canvas.
 
 ## Your work, kept between chats
 
-If configured in your account, Product Wingman also keeps:
+If you choose it when you connect, Product Wingman also keeps:
 
 - **Projects:** one product from discovery to launch, step by step. A board you submit
   for a step is saved in that step.

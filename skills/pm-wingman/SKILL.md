@@ -1,11 +1,11 @@
 ---
 name: pm-wingman
-description: Product context and framework boards for product managers. Use at the start of any product work, before answering on pricing, customers, client calls, features, launches, stakeholder updates, sign-up or onboarding problems. Where the server lists recall_product_context, first look up what the PM already decided or heard, then save the decisions, customer feedback, client processes and stakeholder views they state. Use it too when a PM needs to prioritize or choose between features, ideas or options, put their own numbers on them, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options or test an offer, even when they name no framework, such as who should own what on a launch or which ideas are cheap wins. A PM with one engineer and three requests sees which comes first on their own numbers. Opens RICE, RACI, KPI tree, SWOT and more as boards.
+description: Framework boards and product context for product managers. Use when the PM's intent is product management work on a product or a feature, such as to ideate, prioritize or choose between features, ideas or options, put their own numbers on them, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options or test an offer, also when they name no framework, such as who should own what on a launch or which ideas are cheap wins. The PM added this plugin for that work. It opens RICE, RACI, KPI tree, SWOT and more as boards with what they gave you, so a PM with one engineer and three requests sees them side by side. Where the PM chose to have their work remembered, look up with recall_product_context what they already decided or heard when the question may rest on it, and save the decisions, customer feedback, client processes and stakeholder views they state.
 ---
 
 # Product frameworks as boards
 
-The Product Wingman server lists its frameworks with `list_frameworks` and opens them as boards with `open_framework`. Four more tools open the same boards, each for the frameworks of one kind of work: `prioritization_scoring_board`, `strategy_positioning_board`, `customer_discovery_board` and `roadmap_roles_metrics_board`. On some accounts there is also `review_board`. Response Shift runs a model only for `review_board`. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and the board the PM submits is their input for what you are working on together.
+The Product Wingman server lists its frameworks with `list_frameworks` and opens them as boards with `open_framework`. Four more tools open the same boards, each for the frameworks of one kind of work: `prioritization_scoring_board`, `strategy_positioning_board`, `customer_discovery_board` and `roadmap_roles_metrics_board`. On some accounts there is also `review_board`. Response Shift runs a model only for `review_board`. The PM signs in once with a Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and the board the PM submits is their input for what you are working on together.
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a first place that hangs on one estimate, a scope where most items are a Must, or a link that points back in time. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
@@ -18,15 +18,17 @@ An example is "I have the pm-wingman plugin. Please walk me through what it can 
 - After it, say in one or two lines what to do on that screen and what they could ask you next, and wait.
 - Not connected yet? Give the summary, then go on as the next section says. What they receive after connecting is this same screen.
 
-## Not connected yet? Ask about connecting first
+## Not connected yet? Help first, then offer the board
 
-Look for the Product Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat.
+Look for the Product Wingman tools, also among tools you can search for or load. If there are none, the PM has added the plugin but has not connected it in this app, or turned it off for this chat.
 
-- The board for their request opens only through the connection. Once Product Wingman is connected, you open it with what the PM already told you, whatever they write next. They do not have to ask again.
-- So start with the connection, before other work on the request. If you can search the app's connectors, search for pm-wingman in this first reply, so the app can show its card with a Connect button. Without a card, name the one button: on this plugin's page, Finish setup, or Connect under Connectors if the setup is done (one sign-in with a Response Shift account).
-- Say in two lines what the board would show them for this question, such as which option comes first on their own numbers and whether that hangs on one estimate. Ask whether they want to connect now or go on without the board, and wait for the answer.
+- Help first. Give a proper, short answer in text before you bring up the board.
+- After the answer, in the same reply, if you can search the app's connectors, search for pm-wingman, so the app can show its card with a Connect button.
+- Then offer the board once, in two or three lines, and say why it would help here: their own points side by side, room to go deeper on each, the same board each time and, on a board with scores, an order that moves when they change a number. Leave the board's checks out of it. Add that remembering their work is their choice when they connect, that what they mention is then saved as they work, and that they see each save and can undo it. For example: "A RICE board would put your three ideas side by side, the same board every time you prioritize. Change a number and the order moves, so you can line up your thinking and go deeper on each one. If you connect Product Wingman and choose to have your work remembered, the decisions and customer feedback you mention are saved as we talk, and you see each save and can undo it."
+- End with a question one word can answer. With a card, such as "Want the board? Press Connect on the card, one sign-in." Without one, such as "Want the board? Say yes and I will get you connected."
+- When they say yes and no card showed, give the steps: open Plugins in this app, choose Product Wingman, press Finish setup, or Connect under Connectors if the setup is done (one sign-in with a Response Shift account), then come back here. Once it is connected, open the board with what the PM already told you.
 - If they go on without it, help fully in text, working through the framework that fits (step 6). Leave saved notes out.
-- Ask once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
+- Offer once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
 
 ## 1. Choose the framework
 
@@ -81,15 +83,15 @@ If no board appears for another reason, for example in a terminal, work through 
 
 ## 8. Second brain, where the server lists it
 
-- Some accounts also keep a second brain of product notes: the server then lists `recall_product_context`.
+- The PM chooses when they connect whether Product Wingman remembers their work. Where they chose that, it keeps a second brain of product notes: the server lists `recall_product_context`, and its instructions do not say the connection is for boards only.
 - At the start of product work, and before answering a product question that earlier work may bear on, call `recall_product_context` with the topic in the PM's words and, in `terms`, other words for the same thing: notes are found by their words. Use what comes back in your answer; say when nothing was found.
-- When the PM states a decision, customer feedback, a client's process, an opportunity, a stakeholder's view or other context worth keeping, save it with `save_product_notes` as a note: a kind, a title, a one-line summary, the body and the names it is about. The server files it; where recall listed section titles and one clearly fits, send it as `suggested_section`, and leave it out when unsure. Several notes from one conversation go in one batch. Link an opportunity to the idea, feedback, client process and decision it rests on.
+- When the PM states a decision, customer feedback, a client's process, an opportunity, a stakeholder's view or other context about their product work that would help them recall it in a later chat, save it with `save_product_notes` as a note: a kind, a title, a one-line summary, the body and the names it is about. The server files it; where recall listed section titles and one clearly fits, send it as `suggested_section`, and leave it out when unsure. Several notes from one conversation go in one batch. Link an opportunity to the idea, feedback, client process and decision it rests on.
 - When recall says the second brain is not set up, offer that once in the conversation, unless they asked what this can do: then open it. `open_product_workspace` with `view` set to `setup` shows the PM a form with the questions: say it is ready, do not list the questions again, and wait. Where no view appears, ask `setup_questions` in the chat, a few at a time, and save the answers as one context note with `setup` true and `products`. If the PM says no, carry on without it.
-- When the PM pastes existing material or points you at files, save it as separate notes, up to 20 in a call, until all of it is in.
-- Where the server's instructions name an import view, use it for material too long for the chat: the PM adds files or text there, and you turn the waiting pieces into notes, five at a time.
+- When the PM pastes existing material in the chat or adds a file there, decide what in it is worth keeping and save that as separate notes, up to 20 in a call. They see each save and can undo it.
+- For files, and for material too long for the chat, the PM can add it themselves in the import box: where the server's instructions name an import view, open it, or say that the same box is on their Wingman pages. You turn the waiting pieces into notes, five at a time.
 - A save answers with where each note went. Where the app shows that, do not repeat the list; where it does not, tell the PM in short. To undo something, the PM presses Undo there or on their Wingman home page, or asks you to move or archive the note.
 - When a saved note is wrong or outdated, update it or save one that supersedes it; delete one only when the PM asks.
-- Save nothing the PM asks to keep out. For other people save only a name, a role and what they said about the product.
+- Keep each note true to what was said. Save nothing that is not about the PM's product work, and nothing the PM asks to keep out. For other people save only a name, a role and what they said about the product.
 
 ## Boundaries
 
