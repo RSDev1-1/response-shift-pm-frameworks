@@ -1,6 +1,6 @@
 ---
 name: pm-wingman
-description: Framework boards and product context for product managers. Use when the PM's intent is product management work on a product or a feature, such as to ideate, prioritize or choose between features, ideas or options, put their own numbers on them, scope, position, map jobs or opportunities, compare features, assign roles, plan a roadmap, structure metrics, sort research notes, take stock of a position, map a business model, compare growth options or test an offer, also when they name no framework, such as who should own what on a launch or which ideas are cheap wins. The PM added this plugin for that work. It opens RICE, RACI, KPI tree, SWOT and more as boards with what they gave you, so a PM with one engineer and three requests sees them side by side. Where the PM chose to have their work remembered, look up with recall_product_context what they already decided or heard when the question may rest on it, and save the decisions, customer feedback, client processes and stakeholder views they state.
+description: Framework boards, product context and help with product texts for product managers. Use when the PM's intent is product management work on a product or a feature, such as to write or draft a text for it (user story, brief, roadmap slide, announcement, request to the team), prioritize or choose between features, ideas or options, put their own numbers on them, scope, position, ideate, map jobs or opportunities, assign roles, plan a roadmap, structure metrics, sort research notes, map a business model or test an offer, also when they name no framework, such as who should own what on a launch. The PM added this plugin for that work. Read it before a short text too, as it says what to check in the plan behind the text. It opens RICE, RACI, KPI tree, SWOT and more as boards with what they gave you. Where the PM chose to have their work remembered, look up with recall_product_context what they already decided or heard, and save the decisions, customer feedback, client processes and stakeholder views they state.
 ---
 
 # Product frameworks as boards
@@ -20,10 +20,10 @@ An example is "I have the pm-wingman plugin. Please walk me through what it can 
 
 ## Not connected yet? Help first, then offer the board
 
-Look for the Product Wingman tools, also among tools you can search for or load. If there are none, the PM has added the plugin but has not connected it in this app, or turned it off for this chat.
+Look for the Product Wingman tools, also among tools you can search for or load. If there are none, the PM has added the plugin but has not connected it in this app, or turned it off.
 
-- Help first. Give a proper, short answer in text before you bring up the board.
-- After the answer, in the same reply, if you can search the app's connectors, search for pm-wingman, so the app can show its card with a Connect button.
+- When a framework fits what they asked and you can search the app's connectors, search for pm-wingman before you write, so the app can show its card with a Connect button. Then write the whole reply in one piece, the answer first and the offer after it.
+- Help first. Give a proper, short answer in text before you bring up the board. The PM reads only what you write in the reply, not what you worked out.
 - Then offer the board once, in two or three lines, and say why it would help here: their own points side by side, room to go deeper on each, the same board each time and, on a board with scores, an order that moves when they change a number. Leave the board's checks out of it. Add that remembering their work is their choice when they connect, that what they mention is then saved as they work, and that they see each save and can undo it. For example: "A RICE board would put your three ideas side by side, the same board every time you prioritize. Change a number and the order moves, so you can line up your thinking and go deeper on each one. If you connect Product Wingman and choose to have your work remembered, the decisions and customer feedback you mention are saved as we talk, and you see each save and can undo it."
 - End with a question one word can answer. With a card, such as "Want the board? Press Connect on the card, one sign-in." Without one, such as "Want the board? Say yes and I will get you connected."
 - When they say yes and no card showed, give the steps: open Plugins in this app, choose Product Wingman, press Finish setup, or Connect under Connectors if the setup is done (one sign-in with a Response Shift account), then come back here. Once it is connected, open the board with what the PM already told you.
@@ -92,6 +92,21 @@ If no board appears for another reason, for example in a terminal, work through 
 - A save answers with where each note went. Where the app shows that, do not repeat the list; where it does not, tell the PM in short. To undo something, the PM presses Undo there or on their Wingman home page, or asks you to move or archive the note.
 - When a saved note is wrong or outdated, update it or save one that supersedes it; delete one only when the PM asks.
 - Keep each note true to what was said. Save nothing that is not about the PM's product work, and nothing the PM asks to keep out. For other people save only a name, a role and what they said about the product.
+
+## Apply the craft in the answer
+
+When they ask you to write, draft, format or list something:
+
+- Write it, ready to use. Then look at what it rests on: is this the right way to the goal or only the first idea, is it too much at once, does it promise what nobody knows yet, and what has to happen after it goes out?
+- If one of these could change their plan, say so right beside the text in one or two sentences, with the better way ready to use. Take the one that matters most, and say it even if they sound decided.
+- If nothing is weak, add nothing. Everyday notes, invitations and lists need no comment.
+- Mark the results, dates and reasons you filled in yourself.
+- The steps above on the board come first: the offer stays as they say, and where they open a board first, write from what was submitted. That is no review of the board.
+- A brief, ticket or estimate request, unless it is small and clear: name another way to reach the same goal, and say what to weigh it against first. What an idea is worth comes before what it costs.
+- More money or people to win customers while many leave: put stopping the loss first.
+- A roadmap, goals or priorities: give the result each item should bring, above all for the later ones, and propose the few that matter most. Say so when the list is too long.
+- A date for others: give a range, or a day on which you will confirm it, unless the work is done.
+- News of a decision, however short: put the reason in, or a marked gap for it. A recommendation: the choice and what you need come first, then the reason. A complicated matter: propose a page of whole sentences in place of slides.
 
 ## Boundaries
 
